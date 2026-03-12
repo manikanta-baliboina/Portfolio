@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baliboina Manikanta | Portfolio</title>
+  <meta name="description" content="Portfolio of Baliboina Manikanta, a fresher software developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">Manikanta.dev</a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="section hero">
+      <div class="container hero-grid reveal">
+        <div>
+          <p class="tag" id="heroRoleTag">Fresher Software Developer</p>
+          <h1 id="heroName">Baliboina Manikanta</h1>
+          <p class="lead" id="heroLead">I build clean and practical web applications with a strong focus on real-world impact, responsive UX, and maintainable code.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn primary">See My Work</a>
+            <a href="#contact" class="btn ghost">Hire Me</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="profile-pic-wrap">
+            <img id="profileImage" class="profile-pic hidden" alt="Profile" />
+            <div id="profileFallback" class="profile-fallback">BM</div>
+          </div>
+          <p><span>Email</span> <a id="emailLink" href="mailto:manikanta1610598@gmail.com">manikanta1610598@gmail.com</a></p>
+          <p><span>Phone</span> <a id="phoneLink" href="tel:+910000000000">+91 00000 00000</a></p>
+          <p><span>LinkedIn</span> <a id="linkedinLink" href="http://www.linkedin.com/in/manikantayadavb" target="_blank" rel="noreferrer">manikantayadavb</a></p>
+          <p><span>GitHub</span> <a id="githubLink" href="https://github.com/manikanta-baliboina" target="_blank" rel="noreferrer">manikanta-baliboina</a></p>
+          <p><span>Role</span> <span id="openToText" class="inline-value">Open to entry-level opportunities</span></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container reveal block">
+        <h2>About</h2>
+        <p id="aboutText">I am a motivated software developer at the beginning of my career, with hands-on project experience in full-stack web development. I enjoy solving practical problems, learning fast, and shipping meaningful features from idea to deployment.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container reveal block">
+        <h2>Skills</h2>
+        <div class="chip-grid" id="skillsList"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container reveal block">
+        <h2>Projects</h2>
+        <div class="card-grid" id="projectsList"></div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section section-alt">
+      <div class="container reveal block">
+        <h2>Certifications</h2>
+        <ul class="cert-list">
+          <li>Web Development and Full-Stack Learning Path (Hands-on)</li>
+          <li>JavaScript and Frontend Development Practice</li>
+          <li>Python and Backend Development Practice</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container reveal block">
+        <h2>Contact</h2>
+        <p>If you have an internship, entry-level role, or collaboration opportunity, I would love to connect.</p>
+        <div class="contact-grid">
+          <a id="contactEmail" href="mailto:manikanta1610598@gmail.com">manikanta1610598@gmail.com</a>
+          <a id="contactPhone" href="tel:+910000000000">+91 00000 00000</a>
+          <a id="contactGithub" href="https://github.com/manikanta-baliboina" target="_blank" rel="noreferrer">github.com/manikanta-baliboina</a>
+          <a id="contactLinkedin" href="http://www.linkedin.com/in/manikantayadavb" target="_blank" rel="noreferrer">linkedin.com/in/manikantayadavb</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><span id="year"></span> Baliboina Manikanta. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="openEditor" class="editor-toggle" type="button">Admin Edit</button>
+
+  <div id="editorModal" class="editor-modal hidden" aria-hidden="true">
+    <div class="editor-panel">
+      <div class="editor-head">
+        <h3>Edit Portfolio</h3>
+        <button id="closeEditor" class="close-btn" type="button">X</button>
+      </div>
+
+      <div class="editor-grid">
+        <label>Name<input id="inputName" type="text" /></label>
+        <label>Role Tag<input id="inputRoleTag" type="text" /></label>
+        <label>Open To<input id="inputOpenTo" type="text" /></label>
+        <label>Email<input id="inputEmail" type="email" /></label>
+        <label>Phone<input id="inputPhone" type="text" /></label>
+        <label>LinkedIn URL<input id="inputLinkedin" type="url" /></label>
+        <label>GitHub URL<input id="inputGithub" type="url" /></label>
+        <label class="full">Hero Intro<textarea id="inputLead" rows="3"></textarea></label>
+        <label class="full">About<textarea id="inputAbout" rows="4"></textarea></label>
+        <label class="full">Profile Picture<input id="inputProfilePic" type="file" accept="image/*" /></label>
+        <div class="full adjust-wrap">
+          <h4>Profile Picture Adjust</h4>
+          <div class="adjust-grid">
+            <label>Zoom<input id="inputProfileZoom" type="range" min="1" max="2.5" step="0.01" /></label>
+            <label>Horizontal<input id="inputProfileX" type="range" min="0" max="100" step="1" /></label>
+            <label>Vertical<input id="inputProfileY" type="range" min="0" max="100" step="1" /></label>
+          </div>
+        </div>
+      </div>
+
+      <div class="editor-section">
+        <h4>Skills</h4>
+        <div class="inline-form">
+          <input id="newSkill" type="text" placeholder="Add a skill" />
+          <button id="addSkill" type="button" class="btn small">Add</button>
+        </div>
+        <div id="editorSkills" class="editor-list"></div>
+      </div>
+
+      <div class="editor-section">
+        <h4>Projects</h4>
+        <div class="project-form">
+          <input id="projectTitle" type="text" placeholder="Project title" />
+          <input id="projectMeta" type="text" placeholder="Project tech/meta" />
+          <input id="projectLink" type="url" placeholder="Project URL" />
+          <textarea id="projectDesc" rows="3" placeholder="Project description"></textarea>
+          <label>Project Image<input id="projectImage" type="file" accept="image/*" /></label>
+          <button id="addProject" type="button" class="btn small">Add Project</button>
+        </div>
+        <div id="editorProjects" class="editor-list"></div>
+      </div>
+
+      <div class="editor-actions">
+        <button id="saveChanges" type="button" class="btn primary">Save Changes</button>
+        <button id="lockEditor" type="button" class="btn ghost">Lock Editor</button>
+        <button id="resetData" type="button" class="btn ghost">Reset Default</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
